@@ -8,14 +8,14 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <UniformGrid Columns="2" Rows="4" Margin="10">
-            <TextBox x:Name="Textbox1"/>
-            <TextBox x:Name="Textbox2"/>
-            <Button Content="+" />
-            <Button Content="-" />
-            <Button Content="*" />
-            <Button Content="/" />
-            <Button Content="x2" />
-            <Button Content="sqrt" />
+            <TextBox x:Name="InputBox"/>
+            <TextBox x:Name="OutputBox"/>
+            <Button x:Name="Plus" Content="+" />
+            <Button x:Name="Minus" Content="-" />
+            <Button x:Name="Mult" Content="*" Click="Mult_Click" />
+            <Button x:Name="Div" Content="/"  />
+            <Button x:Name="Sqr" Content="x2" />
+            <Button x:Name="Sqrt" Content="sqrt" />
         </UniformGrid>
     </Grid>
 </Window>

@@ -20,5 +20,10 @@ namespace CalcCalcGleb
         {
             InitializeComponent();
         }
+
+        private void Mult_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
