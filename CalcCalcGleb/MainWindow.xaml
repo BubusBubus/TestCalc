@@ -16,6 +16,7 @@
             <Button Content="/" />
             <Button Content="x2" />
             <Button Content="sqrt" />
+            <Button Content="sqrt" />
         </UniformGrid>
     </Grid>
 </Window>
