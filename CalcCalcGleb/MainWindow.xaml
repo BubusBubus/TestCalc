@@ -1,0 +1,22 @@
+﻿<Window x:Class="CalcCalcGleb.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CalcCalcGleb"
+        mc:Ignorable="d" FontSize ="40"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <UniformGrid Columns="2" Rows="4" Margin="10">
+            <TextBox x:Name="Textbox1"/>
+            <TextBox x:Name="Textbox2"/>
+            <Button Content="+" />
+            <Button Content="-" />
+            <Button Content="*" />
+            <Button Content="/" />
+            <Button Content="x2" />
+            <Button Content="sqrt" />
+            <Button Content="sqrt" />
+        </UniformGrid>
+    </Grid>
+</Window>
