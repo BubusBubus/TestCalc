@@ -8,8 +8,8 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <UniformGrid Columns="2" Rows="4" Margin="10">
-            <TextBox x:Name="InputBox"/>
-            <TextBox x:Name="OutputBox"/>
+            <TextBox x:Name="InputBox" TextChanged="InputBox_TextChanged" Text="0"/>
+            <TextBox x:Name="OutputBox" IsReadOnly="True"/>
             <Button x:Name="Plus" Content="+" />
             <Button x:Name="Minus" Content="-" />
             <Button x:Name="Mult" Content="*" Click="Mult_Click" />

@@ -11,9 +11,6 @@ using System.Windows.Shapes;
 
 namespace CalcCalcGleb
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
@@ -24,6 +21,11 @@ namespace CalcCalcGleb
         private void Mult_Click(object sender, RoutedEventArgs e)
         {
 
+        }
+
+        private void InputBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            int input = int.Parse(InputBox.Text);
         }
     }
 }
